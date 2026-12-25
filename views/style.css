@@ -1,12 +1,13 @@
-.message{
+.message {
     background-color: aquamarine;
-    margin: 20px;
+    margin: 5px 0;
     border-radius: 10px;
     padding: 0 0 10px 0;
-    max-width: 400px;
+    display: flex;
+    flex-direction: column;
 }
 
-.user{
+.user {
     border-radius: 10px 10px 0 0;
     padding: 10px;
     font-weight: bold;
@@ -15,30 +16,57 @@
 
 
 }
-.text{
+
+.detail{
+    font-size: smaller;
+    text-decoration: none;
+    align-self: flex-end;
+    margin-right: 10px;
+}
+
+.text {
     padding: 10px;
 }
 
-.time{
+.time {
     font-size: small;
     text-align: right;
     padding: 0 10px 0 0;
 }
-body{
-    background-color:cadetblue;
-    margin: auto;
 
+body {
+    background-color: cadetblue;
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    margin: auto;
 }
+
 .btn {
-  display: inline-block;
-  padding: 8px 16px;
-  background-color: #2563eb;
-  color: #ffffff;
-  text-decoration: none;
-  border-radius: 6px;
-  font-family: sans-serif;
+    padding: 8px 16px;
+    background-color: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-family: sans-serif;
+    align-self: flex-end;
 }
 
 .btn:hover {
-  background-color: #1d4ed8;
+    background-color: #1d4ed8;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    border: solid 1px yellow;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 30px;
+    gap:10px;
+    align-items: center;
+}
+
+button{
+    align-self: center;
 }

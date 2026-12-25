@@ -14,7 +14,7 @@
     <% messages.forEach(message=>{ %>
         <div class="message">
             <div class="user">
-                <%= message.user %>
+               From: <%= message.user %>
             </div>
             <div class="text">
                 <%= message.text %>
@@ -22,6 +22,7 @@
             <div class="time">
                 <%= message.added %>
             </div>
+            <a class="detail" href="/detail/<%= encodeURIComponent(message.user) %>" target="_blank">All message from <%= message.user %></a>
         </div>
         <% }) %>
             <a class="btn" href="/new">New Message</a>

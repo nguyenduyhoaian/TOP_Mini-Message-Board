@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>Message Detail</title>
+
+</head>
+
+<body>
+    <h3>Message detail</h3>
+    <% if (messages.length==0){ %>
+        No message found
+        <% } else { %>
+            <h4>From: <%=messages[0].user %>
+            </h4>
+            <% messages.forEach(message=>{ %>
+                <div class="message">
+                    <div class="text">
+                        <b>Message: </b>
+                        <%= message.text %>
+                    </div>
+                    <div class="text">
+                        <b> Time send: </b>
+                        <%= message.added %>
+                    </div>
+                </div>
+
+                <% }) }%>
+</body>
+
+</html>

@@ -2,31 +2,18 @@ import express from "express";
 import { loadEnvFile } from "node:process"
 loadEnvFile();
 import newRoute from "./routers/form.js"
-
-const messages = [
-  {
-    text: "Hi there!",
-    user: "Amando",
-    added: new Date()
-  },
-  {
-    text: "Hello World!",
-    user: "Charles",
-    added: new Date()
-  }
-];
-
+import {router} from "./routers/detail.js"
+import { showMessageBoard } from "./controllers/messageController.js"
 
 const app = express()
 app.set("views","./views")
 app.set("view engine","ejs")
 app.use(express.static("./views"))
+app.use(express.urlencoded({extended:true}))
 app.use("/new",newRoute)
+app.use("/detail",router)
 
-app.get("/", (req, res) => {
-    res.render("index.ejs",{title: "Mini Messageboard",messages:messages})
-})
-
+app.get("/", showMessageBoard)
 const PORT = process.env.PORT || 3000
 app.listen(PORT, (error) => {
     if (error) console.log(error)
