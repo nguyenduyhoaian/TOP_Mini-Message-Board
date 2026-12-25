@@ -1,3 +1,5 @@
+
+
 .message {
     background-color: aquamarine;
     margin: 5px 0;
@@ -65,7 +67,9 @@ form {
     margin: 30px;
     gap:10px;
     align-items: center;
+    background-color: aquamarine;
 }
+
 
 button{
     align-self: center;
